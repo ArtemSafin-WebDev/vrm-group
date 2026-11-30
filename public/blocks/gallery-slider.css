@@ -209,6 +209,7 @@
 }
 
 .gallery-slider--article .swiper {
+  margin-inline: 0;
   overflow: hidden;
 }
 
