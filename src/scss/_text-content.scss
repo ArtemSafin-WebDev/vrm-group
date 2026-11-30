@@ -82,8 +82,11 @@
       padding: 0.5rem 1rem;
     }
   }
+}
 
-  :where(ul) {
+.text-content,
+.article-detail__text-content {
+  :where(ul:not(.article-detail__toc ul)) {
     display: flex;
     flex-direction: column;
     gap: 2.4rem;
@@ -126,7 +129,7 @@
       }
     }
   }
-  :where(ol) {
+  :where(ol:not(.article-detail__toc ol)) {
     display: flex;
     flex-direction: column;
     gap: 2.4rem;

@@ -123,11 +123,11 @@
     max-width: var(--article-text-width);
   }
 
-  :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) {
+  :where(p, figure, pre, .wp-block-embed, .wp-block-table) {
     margin: 0;
   }
 
-  :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) + :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) {
+  :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) + :where(p, figure, pre, .wp-block-embed, .wp-block-table) {
     margin-top: 0.8rem;
   }
 
@@ -151,37 +151,6 @@
 
   > :first-child {
     margin-top: 0;
-  }
-
-  :where(ul, ol) {
-    padding-inline-start: 2.8rem;
-  }
-
-  :where(ul) {
-    list-style: none;
-
-    > li {
-      position: relative;
-
-      &::before {
-        content: "";
-        position: absolute;
-        inset-inline-start: -2.8rem;
-        top: -0.25rem;
-        width: 2.9rem;
-        height: 2.9rem;
-        background: url("../images/article-list-marker.svg") center / contain no-repeat;
-      }
-    }
-  }
-
-  :where(ol) {
-    list-style: decimal;
-
-    > li::marker {
-      color: #067b62;
-      font-weight: 700;
-    }
   }
 
   :where(p, li, figcaption) a {
