@@ -25,13 +25,9 @@
 .article-detail__heading {
   max-width: 84.7rem;
   margin-bottom: 5.2rem;
-  font-size: 4rem;
-  font-weight: 700;
-  line-height: 1.2;
   overflow-wrap: anywhere;
 
   @include breakpoint(mobile) {
-    font-size: 2.8rem;
     margin-bottom: 2.4rem;
   }
 }
@@ -113,9 +109,6 @@
 
 .article-detail__text-content {
   --article-text-width: 90.2rem;
-  color: #272727;
-  font-size: 1.8rem;
-  line-height: 1.35;
   overflow-wrap: anywhere;
   min-width: 0;
 
@@ -123,30 +116,16 @@
     max-width: var(--article-text-width);
   }
 
-  :where(p, figure, pre, .wp-block-embed, .wp-block-table) {
+  :where(figure, pre, .wp-block-embed, .wp-block-table) {
     margin: 0;
   }
 
-  :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) + :where(p, figure, pre, .wp-block-embed, .wp-block-table) {
+  :where(p, ul, ol, figure, pre, .wp-block-embed, .wp-block-table) + :where(figure, pre, .wp-block-embed, .wp-block-table) {
     margin-top: 0.8rem;
   }
 
   :where(h2, h3, h4, h5, h6) {
-    font-weight: 700;
-    line-height: 1.35;
-    color: var(--text-color);
-    margin: 3.2rem 0 0.8rem;
     scroll-margin-top: 12rem;
-  }
-
-  :where(h2) {
-    font-size: 3.2rem;
-    line-height: 1.45;
-    margin-top: 4rem;
-  }
-
-  :where(h3, h4, h5, h6) {
-    font-size: 2.4rem;
   }
 
   > :first-child {
@@ -201,23 +180,12 @@
     margin: 4rem 0 0;
     padding-inline-end: 7.2rem;
     background: #fff url("../images/article-summary-decoration.svg") top right / 3.8rem auto no-repeat;
+    color: #272727;
     font-size: 2rem;
     font-weight: 600;
   }
 
   @include breakpoint(mobile) {
-    font-size: 1.6rem;
-
-    :where(h2) {
-      font-size: 2.4rem;
-      margin-top: 3.2rem;
-    }
-
-    :where(h3, h4, h5, h6) {
-      font-size: 2rem;
-      margin-top: 2.4rem;
-    }
-
     :where(.article-detail__summary, blockquote.wp-block-quote) {
       font-size: 1.6rem;
       padding: 2rem 4.8rem 2rem 2rem;
