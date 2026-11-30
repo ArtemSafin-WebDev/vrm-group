@@ -27,7 +27,6 @@ import cart from "./cart";
 import textAreaSizer from "./textAreaSizer";
 import automation from "./automation";
 import reasons from "./reasons";
-import articleContents from "./articleContents";
 
 document.addEventListener("DOMContentLoaded", () => {
   menu();
@@ -57,7 +56,6 @@ document.addEventListener("DOMContentLoaded", () => {
   textAreaSizer();
   automation();
   reasons();
-  articleContents();
 });
 
 window.addEventListener("load", () => {
