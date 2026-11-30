@@ -161,10 +161,8 @@
 
       &::before {
         content: counter(ordered-list, decimal-leading-zero);
-        font-size: 2rem;
         font-style: normal;
         font-weight: 700;
-        line-height: 1.3;
         color: var(--primary-color);
         align-self: flex-start;
         grid-row: 1 / 2;
