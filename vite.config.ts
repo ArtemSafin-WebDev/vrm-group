@@ -7,6 +7,14 @@ import globalContext from "./pages-data/globalContext";
 import pagesConfig from "./pages.config";
 
 export default {
+  experimental: {
+    renderBuiltUrl(
+      _filename: string,
+      { hostType, type }: { hostType: string; type: string }
+    ) {
+      if (hostType === "css" && type === "asset") return { relative: true };
+    },
+  },
   build: {
     rollupOptions: {
       output: {
