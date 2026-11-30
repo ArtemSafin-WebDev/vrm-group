@@ -16,6 +16,7 @@
 
 .gallery-slider .swiper-slide {
   width: auto;
+  max-width: 100%;
   margin-right: calc(2.4rem * var(--scale-factor, 1));
   height: auto;
   box-sizing: border-box;
@@ -58,7 +59,7 @@
 .gallery-slider .gallery-slider__card-image {
   display: block;
   width: auto;
-  max-width: none;
+  max-width: 100%;
   height: calc(39.2rem * var(--scale-factor, 1));
   object-fit: contain;
   border-radius: calc(0.8rem * var(--scale-factor, 1));
