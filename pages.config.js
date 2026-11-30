@@ -5,6 +5,7 @@ import news from "./pages-data/news";
 import individualSolutions from "./pages-data/individual-solutions";
 import about from "./pages-data/about";
 import article from "./pages-data/article";
+import articles from "./pages-data/articles";
 import notFound from "./pages-data/404";
 import brand from "./pages-data/brand";
 import faq from "./pages-data/faq";
@@ -36,6 +37,7 @@ const pagesConfig = {
   ...individualSolutions,
   ...about,
   ...article,
+  ...articles,
   ...notFound,
   ...brand,
   ...faq,

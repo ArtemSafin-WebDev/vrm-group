@@ -41,6 +41,8 @@
 - **[Сертификаты и документы](https://vrm-group.netlify.app/certificates.html)**
 - **[Новости](https://vrm-group.netlify.app/news.html)**
 - **[Страница новости](https://vrm-group.netlify.app/article.html)**
+- **[Статьи](https://vrm-group.netlify.app/articles.html)**
+- **[Страница статьи](https://vrm-group.netlify.app/article-detail.html)**
 - **[Часто задаваемые вопросы](https://vrm-group.netlify.app/faq.html)**
 - **[Вакансии](https://vrm-group.netlify.app/vacancies.html)**
 - **[Контакты](https://vrm-group.netlify.app/contacts.html)**

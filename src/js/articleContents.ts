@@ -1,12 +1,12 @@
 export default function articleContents() {
-  const article = document.querySelector(".article");
-  const contents = article?.querySelector<HTMLElement>(".article__toc");
+  const article = document.querySelector(".article-detail");
+  const contents = article?.querySelector<HTMLElement>(".article-detail__toc");
   const list = contents?.querySelector("ol");
 
   if (!article || !contents || !list) return;
 
   const headings = Array.from(
-    article.querySelectorAll<HTMLHeadingElement>(".article__text-content h2")
+    article.querySelectorAll<HTMLHeadingElement>(".article-detail__text-content h2")
   ).filter((heading) => heading.textContent?.trim());
 
   if (headings.length < 2) return;

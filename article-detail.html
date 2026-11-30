@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+  <head>
+    {{> meta }}
+    <link rel="stylesheet" href="/blocks/gallery-slider.css">
+  </head>
+
+  <body>
+    {{> header }}
+    <main class="page-main">
+      {{> article-detail }}
+      {{> has-questions questionImage="/images/article/contact.webp" }}
+    </main>
+    {{> footer }}
+    {{> modals }}
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+    <script src="/blocks/gallery-slider.js" defer></script>
+    <script type="module" src="/src/js/main.ts"></script>
+  </body>
+
+</html>
