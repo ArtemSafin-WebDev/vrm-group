@@ -1,3 +1,8 @@
+@counter-style article-decimal {
+  system: extends decimal-leading-zero;
+  suffix: " ";
+}
+
 .article-detail {
   @include blockWrapper;
   margin-bottom: 12rem;
@@ -153,11 +158,9 @@
     margin-top: 0;
   }
 
-  :where(ul, ol) {
-    padding-inline-start: 2.8rem;
-  }
-
   :where(ul) {
+    --article-bullet-indent: 3.2rem;
+    padding-inline-start: var(--article-bullet-indent);
     list-style: none;
 
     > li {
@@ -166,7 +169,7 @@
       &::before {
         content: "";
         position: absolute;
-        inset-inline-start: -2.8rem;
+        inset-inline-start: calc(-1 * var(--article-bullet-indent));
         top: -0.25rem;
         width: 2.9rem;
         height: 2.9rem;
@@ -176,20 +179,22 @@
   }
 
   :where(ol:not(.article-detail__toc ol)) {
-    list-style: decimal;
+    padding-inline-start: 2.8rem;
+    list-style-type: decimal-leading-zero;
+    list-style-type: article-decimal;
 
     > li::before {
       content: none;
     }
 
     > li::marker {
-      color: #067b62;
+      color: var(--primary-color);
       font-weight: 700;
     }
   }
 
   :where(p, li, figcaption) a {
-    color: #067b62;
+    color: inherit;
     text-decoration: underline;
     text-underline-offset: 0.15em;
   }
@@ -258,6 +263,10 @@
       padding: 2rem 4.8rem 2rem 2rem;
     }
   }
+}
+
+.article-detail__accent {
+  color: var(--primary-color);
 }
 
 .article-detail__toc {
